@@ -325,6 +325,14 @@ function Landing({
                 </span>
                 Explore KezSpeak
               </a>
+              <a
+                href="https://keztutorial.vercel.app/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-center rounded-xl border border-slate-200 bg-white px-5 py-4 text-sm font-bold text-kez-blue transition hover:border-kez-blue hover:bg-kez-blue-light"
+              >
+                Explore Kez Tutorial Services
+              </a>
             </div>
             <div className="mt-12 flex items-center gap-4">
               <div className="flex -space-x-3">
@@ -487,19 +495,19 @@ function Landing({
           </div>
           <div className="flex gap-3">
             <a
-              href="#"
-              className="grid size-9 place-items-center rounded-full bg-white font-bold text-kez-blue shadow-sm"
-            >
-              in
-            </a>
-            <a
-              href="#"
+              href="https://www.facebook.com/Kez.Tutorial.Service"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Kez Tutorial Services on Facebook"
               className="grid size-9 place-items-center rounded-full bg-white font-bold text-kez-blue shadow-sm"
             >
               f
             </a>
             <a
-              href="#"
+              href="https://www.instagram.com/kez.academy"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Kez Tutorial Services on Instagram"
               className="grid size-9 place-items-center rounded-full bg-white font-bold text-kez-blue shadow-sm"
             >
               ◎
